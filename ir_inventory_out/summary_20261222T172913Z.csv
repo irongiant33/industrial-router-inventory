@@ -1,0 +1,2 @@
+host,status,platform,cellular_slots,ios_xe_version,power_consumed,imeis,gps_feature,dying_gasp_ref,iox_running_apps,error
+192.168.205.129,ok,IR1101,"0/1/0, 0/1/1",BLD_V1718_THROTTLE_LATEST_20251008_010223,7.03 Watts,,enabled,yes,"te, sea",

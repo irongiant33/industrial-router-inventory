@@ -1,0 +1,3 @@
+192.168.205.129
+# uncomment for mulitple routers at once
+# 192.168.206.1

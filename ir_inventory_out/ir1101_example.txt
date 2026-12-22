@@ -1,0 +1,1449 @@
+Host: 192.168.205.129
+Platform: IR1101
+Cellular Slots: 0/1/0, 0/1/1
+Status: ok
+Error: 
+
+=== show version ===
+Cisco IOS XE Software, Version BLD_V1718_THROTTLE_LATEST_20251008_010223
+Cisco IOS Software [IOSXE], ISR Software (ARMV8EL_LINUX_IOSD-UNIVERSALK9-M), Experimental Version 17.18.20251008:021457 [BLD_V1718_THROTTLE_LATEST_20251008_010223:/nobackup/mcpre/s2c-build-ws 101]
+Copyright (c) 1986-2025 by Cisco Systems, Inc.
+Compiled Wed 08-Oct-25 02:15 by mcpre
+
+
+Cisco IOS-XE software, Copyright (c) 2005-2025 by cisco Systems, Inc.
+All rights reserved.  Certain components of Cisco IOS-XE software are
+licensed under the GNU General Public License ("GPL") Version 2.0.  The
+software code licensed under GPL Version 2.0 is free software that comes
+with ABSOLUTELY NO WARRANTY.  You can redistribute and/or modify such
+GPL code under the terms of GPL Version 2.0.  For more details, see the
+documentation or "License Notice" file accompanying the IOS-XE software,
+or the applicable URL provided on the flyer accompanying the IOS-XE
+software.
+
+
+ROM: 4.4(REL)
+
+IR1101-FVH3002L7U6-ITS uptime is 21 minutes
+Uptime for this control processor is 23 minutes
+System returned to ROM by reload at 16:55:51 UTC Tue Dec 22 2026
+System image file is "bootflash:packages.conf"
+Last reload reason: Reload Command
+
+
+
+This product contains cryptographic features and is subject to United
+States and local country laws governing import, export, transfer and
+use. Delivery of Cisco cryptographic products does not imply
+third-party authority to import, export, distribute or use encryption.
+Importers, exporters, distributors and users are responsible for
+compliance with U.S. and local country laws. By using this product you
+agree to comply with applicable laws and regulations. If you are unable
+to comply with U.S. and local laws, return this product immediately.
+
+A summary of U.S. laws governing Cisco cryptographic products may be found at:
+http://www.cisco.com/wwl/export/crypto/tool/stqrg.html
+
+If you require further assistance please contact us by sending email to
+export@cisco.com.
+
+
+Technology Package License Information:
+Controller-managed
+
+The current crypto throughput level is: 250000 kbps
+
+Smart Licensing Status: Smart Licensing Using Policy
+
+cisco IR1101-K9 (ARM64) processor (revision 1.2 GHz) with 1322632K/6147K bytes of memory.
+Processor board ID FVH3002L7U6
+Router operating mode: Controller-Managed
+3 Virtual Ethernet interfaces
+4 FastEthernet interfaces
+1 Gigabit Ethernet interface
+1 Serial interface
+1 terminal line
+2 Cellular interfaces
+32768K bytes of non-volatile configuration memory.
+3971128K bytes of physical memory.
+2865152K bytes of Bootflash at bootflash:.
+
+Configuration register is 0x2102
+
+
+=== show ip interface brief ===
+Interface              IP-Address      OK? Method Status                Protocol
+GigabitEthernet0/0/0   192.168.140.26  YES DHCP   up                    up      
+FastEthernet0/0/1      unassigned      YES unset  down                  down    
+FastEthernet0/0/2      unassigned      YES unset  up                    up      
+FastEthernet0/0/3      unassigned      YES unset  down                  down    
+FastEthernet0/0/4      unassigned      YES unset  down                  down    
+Cellular0/1/0          unassigned      YES IPCP   up                    up      
+Cellular0/1/1          unassigned      YES IPCP   up                    up      
+Sdwan-system-intf      10.100.100.205  YES unset  up                    up      
+vmanage_system         unassigned      YES unset  up                    up      
+Async0/2/0             unassigned      YES unset  up                    down    
+Loopback10             172.16.205.1    YES other  up                    up      
+Loopback65528          192.168.1.1     YES other  up                    up      
+Loopback65529          11.1.100.205    YES other  up                    up      
+NVI0                   unassigned      YES unset  up                    up      
+Tunnel0                192.168.140.26  YES TFTP   up                    up      
+Tunnel14096011         unassigned      NO  TFTP   up                    down    
+VirtualPortGroup4      172.18.205.5    YES other  up                    up      
+VirtualPortGroup7      172.18.205.1    YES other  up                    up      
+Vlan1                  unassigned      YES unset  up                    down    
+Vlan10                 192.168.205.1   YES other  up                    up      
+Vlan20                 192.168.205.129 YES other  up                    up      
+
+=== show inventory ===
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+INFO: Please use "show license UDI" to get serial number for licensing.
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+NAME: "Chassis", DESCR: "IR1101 Base Chassis"
+PID: IR1101-K9         , VID: V10  , SN: FVH3002L7U6
+
+NAME: "Module 0 - Mother Board", DESCR: "Cisco IR1101 motherboard"
+PID: IR1101-K9         , VID: V10  , SN: FVH3001ANQV
+
+NAME: "module subslot 0/0", DESCR: "IR1101-ES-5"
+PID: IR1101-ES-5       , VID: V01  , SN:            
+
+NAME: "module subslot 0/1", DESCR: "P-5GS6-R16SA-GL Module"
+PID: P-5GS6-R16SA-GL   , VID: V02  , SN: FOC295106YH
+
+NAME: "Modem on Cellular0/1/0", DESCR: "Sierra Wireless EM9293"
+PID: EM9293            , VID: 1    , SN: 352152500391795
+
+
+
+=== show platform ===
+Chassis type: IR1101-K9
+
+Slot      Type                State                 Insert time (ago) 
+--------- ------------------- --------------------- ----------------- 
+0         IR1101-K9           ok                    00:22:51      
+ 0/0      IR1101-ES-5         ok                    00:19:44      
+ 0/1      P-5GS6-R16SA-GL     ok                    00:19:44      
+R0        IR1101-K9           ok, active            00:22:51      
+F0        IR1101-K9           ok, active            00:22:51      
+P0        PWR-12V             ok                    00:22:10      
+
+
+=== show power ===
+Main PSU :
+    Total Power Consumed: 7.03 Watts
+    Configured Mode : N/A
+    Current runtime state same : N/A
+    PowerSupplySource : External PS
+
+=== show environment all ===
+Sensor List:  Environmental Monitoring 
+ Sensor                  Location        State           Reading         
+ Temp: TS1               R0              Normal          44 Celsius
+
+
+
+=== show interfaces ===
+GigabitEthernet0/0/0 is up, line protocol is up (connected) 
+  Hardware is IR1101-ES-5, address is b8c9.2445.2e80 (bia b8c9.2445.2e80)
+  Internet address is 192.168.140.26/24
+  MTU 1500 bytes, BW 1000000 Kbit/sec, DLY 10 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation ARPA, loopback not set
+  Keepalive not supported 
+  Full-duplex, 1000Mb/s, link type is auto, media type is 10/100/1000BaseTX
+  input flow-control is off, output flow-control is unsupported 
+  ARP type: ARPA, ARP Timeout 00:20:00
+  Last input 00:00:01, output 00:00:01, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/40 (size/max)
+  30 second input rate 1000 bits/sec, 1 packets/sec
+  30 second output rate 1000 bits/sec, 1 packets/sec
+     971 packets input, 95747 bytes, 0 no buffer
+     Received 3 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     0 watchdog, 654 multicast, 0 pause input
+     875 packets output, 121106 bytes, 0 underruns
+     Output 5 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 1 interface resets
+     0 unknown protocol drops
+     0 babbles, 0 late collision, 0 deferred
+     0 lost carrier, 0 no carrier, 0 pause output
+     0 output buffer failures, 0 output buffers swapped out
+FastEthernet0/0/1 is down, line protocol is down (notconnect) 
+  Hardware is IR1101-ES-5, address is b8c9.2445.2e81 (bia b8c9.2445.2e81)
+  MTU 1500 bytes, BW 100000 Kbit/sec, DLY 100 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation ARPA, loopback not set
+  Keepalive not supported 
+  Auto-duplex, Auto-speed, link type is auto, media type is 10/100BaseTX
+  input flow-control is off, output flow-control is unsupported 
+  ARP type: ARPA, ARP Timeout 04:00:00
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/40 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     0 watchdog, 0 multicast, 0 pause input
+     0 input packets with dribble condition detected
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 multicasts)
+     0 output errors, 0 collisions, 1 interface resets
+     0 unknown protocol drops
+     0 babbles, 0 late collision, 0 deferred
+     0 lost carrier, 0 no carrier, 0 pause output
+     0 output buffer failures, 0 output buffers swapped out
+FastEthernet0/0/2 is up, line protocol is up (connected) 
+  Hardware is IR1101-ES-5, address is b8c9.2445.2e82 (bia b8c9.2445.2e82)
+  MTU 1500 bytes, BW 100000 Kbit/sec, DLY 100 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation ARPA, loopback not set
+  Keepalive not supported 
+  Full-duplex, 100Mb/s, link type is auto, media type is 10/100BaseTX
+  input flow-control is off, output flow-control is unsupported 
+  ARP type: ARPA, ARP Timeout 04:00:00
+  Last input never, output 00:00:01, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/40 (size/max)
+  5 minute input rate 8000 bits/sec, 9 packets/sec
+  5 minute output rate 2000 bits/sec, 3 packets/sec
+     1379 packets input, 129813 bytes, 0 no buffer
+     Received 21 broadcasts (23 multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     0 watchdog, 23 multicast, 0 pause input
+     0 input packets with dribble condition detected
+     336 packets output, 45919 bytes, 0 underruns
+     Output 1 broadcasts (11 multicasts)
+     0 output errors, 0 collisions, 1 interface resets
+     0 unknown protocol drops
+     0 babbles, 0 late collision, 0 deferred
+     0 lost carrier, 0 no carrier, 0 pause output
+     0 output buffer failures, 0 output buffers swapped out
+FastEthernet0/0/3 is down, line protocol is down (notconnect) 
+  Hardware is IR1101-ES-5, address is b8c9.2445.2e83 (bia b8c9.2445.2e83)
+  MTU 1500 bytes, BW 100000 Kbit/sec, DLY 100 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation ARPA, loopback not set
+  Keepalive not supported 
+  Auto-duplex, Auto-speed, link type is auto, media type is 10/100BaseTX
+  input flow-control is off, output flow-control is unsupported 
+  ARP type: ARPA, ARP Timeout 04:00:00
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/40 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     0 watchdog, 0 multicast, 0 pause input
+     0 input packets with dribble condition detected
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 multicasts)
+     0 output errors, 0 collisions, 1 interface resets
+     0 unknown protocol drops
+     0 babbles, 0 late collision, 0 deferred
+     0 lost carrier, 0 no carrier, 0 pause output
+     0 output buffer failures, 0 output buffers swapped out
+FastEthernet0/0/4 is down, line protocol is down (notconnect) 
+  Hardware is IR1101-ES-5, address is b8c9.2445.2e84 (bia b8c9.2445.2e84)
+  MTU 1500 bytes, BW 100000 Kbit/sec, DLY 100 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation ARPA, loopback not set
+  Keepalive not supported 
+  Auto-duplex, Auto-speed, link type is auto, media type is 10/100BaseTX
+  input flow-control is off, output flow-control is unsupported 
+  ARP type: ARPA, ARP Timeout 04:00:00
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/40 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     0 watchdog, 0 multicast, 0 pause input
+     0 input packets with dribble condition detected
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 multicasts)
+     0 output errors, 0 collisions, 1 interface resets
+     0 unknown protocol drops
+     0 babbles, 0 late collision, 0 deferred
+     0 lost carrier, 0 no carrier, 0 pause output
+     0 output buffer failures, 0 output buffers swapped out
+Cellular0/1/0 is up, line protocol is up 
+  Hardware is 5G Advanced Pro CAT-18 pluggable-Global Multimode LTE/LTE-A/LTE-AP/DC-HSPA+/HSP
+  Internet address will be negotiated using IPCP
+  MTU 1500 bytes, BW 50000 Kbit/sec, DLY 20000 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation HDLC, loopback not set
+  Keepalive not supported 
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/40 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored, 0 abort
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+     0 carrier transitions
+Cellular0/1/1 is up, line protocol is up 
+  Hardware is 5G Advanced Pro CAT-18 pluggable-Global Multimode LTE/LTE-A/LTE-AP/DC-HSPA+/HSP
+  MTU 1500 bytes, BW 50000 Kbit/sec, DLY 20000 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation HDLC, loopback not set
+  Keepalive not supported 
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/40 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored, 0 abort
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+     0 carrier transitions
+Sdwan-system-intf is up, line protocol is up 
+  Hardware is Unknown
+  Internet address is 10.100.100.205/32
+  MTU 0 bytes, BW 10000000 Kbit/sec, DLY 0 usec, 
+     reliability 0/255, txload 1/255, rxload 1/255
+  Encapsulation UNKNOWN, loopback set
+  Keepalive not set
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/75/0/0 (size/max/drops/flushes); Total output drops: 0
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored, 0 abort
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+vmanage_system is up, line protocol is up 
+  Hardware is Unknown
+  MTU 0 bytes, BW 10000000 Kbit/sec, DLY 0 usec, 
+     reliability 0/255, txload 1/255, rxload 1/255
+  Encapsulation UNKNOWN, loopback set
+  Keepalive not set
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/75/0/0 (size/max/drops/flushes); Total output drops: 0
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored, 0 abort
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+Async0/2/0 is up, line protocol is down 
+  Hardware is Serial in async mode
+  MTU 1500 bytes, BW 9 Kbit/sec, DLY 100000 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation SCADA, loopback not set
+  Keepalive not set
+  DTR is pulsed for 5 seconds on reset
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 1/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/10 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored, 0 abort
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+     1 carrier transitions
+  DSR=down DTR=up RTS=up CTS=down
+Loopback10 is up, line protocol is up 
+  Hardware is Loopback
+  Internet address is 172.16.205.1/32
+  MTU 1514 bytes, BW 8000000 Kbit/sec, DLY 5000 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation LOOPBACK, loopback not set
+  Keepalive set (10 sec)
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/75/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/0 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored, 0 abort
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+Loopback65528 is up, line protocol is up 
+  Hardware is Loopback
+  Internet address is 192.168.1.1/32
+  MTU 1514 bytes, BW 8000000 Kbit/sec, DLY 5000 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation LOOPBACK, loopback not set
+  Keepalive set (10 sec)
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/75/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/0 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored, 0 abort
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+Loopback65529 is up, line protocol is up 
+  Hardware is Loopback
+  Internet address is 11.1.100.205/32
+  MTU 1514 bytes, BW 8000000 Kbit/sec, DLY 5000 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation LOOPBACK, loopback not set
+  Keepalive set (10 sec)
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/75/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/0 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored, 0 abort
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+NVI0 is up, line protocol is up 
+  Hardware is NVI
+  MTU 9216 bytes, BW 56 Kbit/sec, DLY 5000 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation UNKNOWN, loopback not set
+  Keepalive not set
+  Last input never, output 00:19:49, output hang never
+  Last clearing of "show interface" counters 00:19:53
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored, 0 abort
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+Tunnel0 is up, line protocol is up 
+  Hardware is Tunnel
+  Interface is unnumbered. Using address of GigabitEthernet0/0/0 (192.168.140.26)
+  MTU 9980 bytes, BW 100 Kbit/sec, DLY 50000 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation TUNNEL, loopback not set
+  Keepalive not set
+  Tunnel linestate evaluation up
+  Tunnel source 192.168.140.26 (GigabitEthernet0/0/0)
+   Tunnel Subblocks:
+      src-track:
+         Tunnel0 source tracking subblock associated with GigabitEthernet0/0/0
+          Set of tunnels with source GigabitEthernet0/0/0, 1 member (includes iterators), on interface <OK>
+  Tunnel protocol/transport SDWAN
+  Tunnel TTL 255
+  Tunnel transport MTU 1480 bytes
+  Tunnel transmit bandwidth 8000 (kbps)
+  Tunnel receive bandwidth 8000 (kbps)
+  Tunnel state info: 
+    State change to up   : Dec 22 2026 17:02:11
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters 00:19:54
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 6
+  Queueing strategy: fifo
+  Output queue: 0/0 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored, 0 abort
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+Tunnel14096011 is up, line protocol is down 
+  Hardware is Tunnel
+  Interface is unnumbered. Using address of Cellular0/1/0 (0.0.0.0)
+  MTU 9980 bytes, BW 100 Kbit/sec, DLY 50000 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation TUNNEL, loopback not set
+  Keepalive not set
+  Tunnel linestate evaluation down - linestate reg down
+  Tunnel source UNKNOWN (Cellular0/1/0)
+   Tunnel Subblocks:
+      src-track:
+         Tunnel14096011 source tracking subblock associated with Cellular0/1/0
+          Set of tunnels with source Cellular0/1/0, 1 member (includes iterators), on interface <OK>
+  Tunnel protocol/transport SDWAN
+  Tunnel TTL 255
+  Tunnel transport MTU 1480 bytes
+  Tunnel transmit bandwidth 8000 (kbps)
+  Tunnel receive bandwidth 8000 (kbps)
+  Tunnel state info: 
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters 00:19:54
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 4
+  Queueing strategy: fifo
+  Output queue: 0/0 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored, 0 abort
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+VirtualPortGroup4 is up, line protocol is up 
+  Hardware is Virtual Port Group, address is b8c9.2445.2ef0 (bia b8c9.2445.2ef0)
+  Internet address is 172.18.205.5/30
+  MTU 1500 bytes, BW 750000 Kbit/sec, DLY 1000 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation ARPA, loopback not set
+  Keepalive not supported 
+  ARP type: ARPA, ARP Timeout 04:00:00
+  Last input 00:00:16, output 00:00:16, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/40 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     344 packets input, 26922 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     2 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     0 input packets with dribble condition detected
+     166 packets output, 11400 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 babbles, 0 late collision, 0 deferred
+     0 lost carrier, 0 no carrier
+     0 output buffer failures, 0 output buffers swapped out
+VirtualPortGroup7 is up, line protocol is up 
+  Hardware is Virtual Port Group, address is b8c9.2445.2ef0 (bia b8c9.2445.2ef0)
+  Internet address is 172.18.205.1/30
+  MTU 1500 bytes, BW 750000 Kbit/sec, DLY 1000 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation ARPA, loopback not set
+  Keepalive not supported 
+  ARP type: ARPA, ARP Timeout 04:00:00
+  Last input 00:00:27, output 00:00:27, output hang never
+  Last clearing of "show interface" counters never
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/40 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     491 packets input, 37825 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     0 input packets with dribble condition detected
+     114 packets output, 13807 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 0 collisions, 0 interface resets
+     0 unknown protocol drops
+     0 babbles, 0 late collision, 0 deferred
+     0 lost carrier, 0 no carrier
+     0 output buffer failures, 0 output buffers swapped out
+Vlan1 is up, line protocol is down , Autostate Enabled
+  Hardware is Ethernet SVI, address is b8c9.2445.2ef4 (bia b8c9.2445.2ef4)
+  MTU 1500 bytes, BW 1000000 Kbit/sec, DLY 10 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation ARPA, loopback not set
+  Keepalive not supported 
+  ARP type: ARPA, ARP Timeout 04:00:00
+  Last input never, output never, output hang never
+  Last clearing of "show interface" counters 00:21:30
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/40 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     0 packets output, 0 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 1 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+Vlan10 is up, line protocol is up , Autostate Disabled
+  Hardware is Ethernet SVI, address is b8c9.2445.2ef4 (bia b8c9.2445.2ef4)
+  Internet address is 192.168.205.1/25
+  MTU 1500 bytes, BW 1000000 Kbit/sec, DLY 10 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation ARPA, loopback not set
+  Keepalive not supported 
+  ARP type: ARPA, ARP Timeout 00:20:00
+  Last input never, output 00:10:58, output hang never
+  Last clearing of "show interface" counters 00:19:54
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/40 (size/max)
+  5 minute input rate 0 bits/sec, 0 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     0 packets input, 0 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     25 packets output, 1600 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 1 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+Vlan20 is up, line protocol is up , Autostate Disabled
+  Hardware is Ethernet SVI, address is b8c9.2445.2ef4 (bia b8c9.2445.2ef4)
+  Internet address is 192.168.205.129/25
+  MTU 1500 bytes, BW 1000000 Kbit/sec, DLY 10 usec, 
+     reliability 255/255, txload 1/255, rxload 1/255
+  Encapsulation ARPA, loopback not set
+  Keepalive not supported 
+  ARP type: ARPA, ARP Timeout 00:20:00
+  Last input 00:00:00, output 00:00:00, output hang never
+  Last clearing of "show interface" counters 00:19:54
+  Input queue: 0/375/0/0 (size/max/drops/flushes); Total output drops: 0
+  Queueing strategy: fifo
+  Output queue: 0/40 (size/max)
+  5 minute input rate 5000 bits/sec, 7 packets/sec
+  5 minute output rate 0 bits/sec, 0 packets/sec
+     1139 packets input, 105066 bytes, 0 no buffer
+     Received 0 broadcasts (0 IP multicasts)
+     0 runts, 0 giants, 0 throttles 
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     136 packets output, 11254 bytes, 0 underruns
+     Output 0 broadcasts (0 IP multicasts)
+     0 output errors, 1 interface resets
+     0 unknown protocol drops
+     0 output buffer failures, 0 output buffers swapped out
+
+=== show running-config | section controller cellular ===
+
+
+=== show running-config | include dying-gasp ===
+
+
+=== show controllers ethernet-oam ===
+                                         ^
+% Invalid input detected at '^' marker.
+
+
+=== show app-hosting list ===
+App id                                   State
+---------------------------------------------------------
+te                                       RUNNING
+sea                                      RUNNING
+
+
+=== show iox-service ===
+
+IOx Infrastructure Summary:
+---------------------------
+IOx service (CAF)              : Running
+IOx service (HA)               : Not Supported 
+IOx service (IOxman)           : Running 
+IOx service (Sec storage)      : Running 
+Libvirtd 5.5.0                 : Running
+Dockerd v19.03.13-ce           : Running
+
+
+=== show logging | include CELLWAN|RSSI|RSRP|SINR|dying ===
+*Dec 22 17:01:40.240: %CELLWAN-2-MODEM_DOWN: Modem in slot 0/1 is DOWN
+*Dec 22 17:01:40.247: %CELLWAN-2-MODEM_DOWN: Modem in slot 0/1 is DOWN
+*Dec 22 17:02:06.470: Graphit 5G RSRP/RSRQ LTE modem:[1]
+*Dec 22 17:02:08.804: %CELLWAN-6-SIM_PRESENT: [Cellular0/1/0]: SIM is present in Slot 0
+*Dec 22 17:02:08.814: %CELLWAN-5-SIM_DETECT_COMPLETE: [Cellular0/1/0]: SIM presence detection has completed !!
+*Dec 22 17:02:22.076: %CELLWAN-2-MODEM_RADIO: Cellular0/1/0 Modem radio has been turned off
+*Dec 22 17:02:23.276: %CELLWAN-2-MODEM_RADIO: Cellular0/1/0 Modem radio has been turned on
+*Dec 22 17:03:16.035: %CELLWAN-2-MODEM_UP: Modem in slot 0/1 is now UP
+*Dec 22 17:03:21.243: %CELLWAN-2-MODEM_RADIO: Cellular0/1/0 Modem radio has been turned on
+*Dec 22 17:03:28.499: %CELLWAN-2-MODEM_RADIO: Cellular0/1/0 Modem radio has been turned off
+*Dec 22 17:03:29.701: %CELLWAN-2-MODEM_RADIO: Cellular0/1/0 Modem radio has been turned on
+*Dec 22 17:03:39.670: %CELLWAN-6-CELLULAR_BACKOFF_START: Cellular0/1/0: Cellular back-off has started on PDN 0
+*Dec 22 17:03:39.766: %CELLWAN-6-CELLULAR_BACKOFF_START: Cellular0/1/0: Cellular back-off has started on PDN 1
+
+=== show cellular 0/1/0 hardware ===
+Modem Firmware Version = SWIX65C_02.16.05.00
+Device Model ID =  EM9293
+Package Identifier ID =  
+International Mobile Subscriber Identity (IMSI) = 311480712939999
+International Mobile Equipment Identity (IMEI) = 352152500391795
+Integrated Circuit Card ID (ICCID) = 89148000007427866559
+Mobile Subscriber Integrated Services
+Digital Network-Number (MSISDN) = 13152716094
+Factory Serial Number (FSN) = EG5472023104B1
+Modem Status = Modem Online
+Current Modem Temperature = 40 deg C
+PRI SKU ID = 1105171, PRI version = 030.077_000, Carrier = VERIZON
+OEM PRI version = 001.003
+
+=== show cellular 0/1/0 security ===
+Active SIM = 0
+SIM switchover attempts = 0
+Card Holder Verification (CHV1) = Disabled
+SIM Status = OK
+SIM User Operation Required = None
+Number of CHV1 Retries remaining = 3
+
+=== show cellular 0/1/0 network ===
+Current System Time = Sun Dec 20 23:47:18 2026
+Current Service Status = No service
+Current Service = Unknown
+Current Roaming Status = Roaming
+Network Selection Mode = Automatic
+Network = AT&T
+Mobile Country Code (MCC) = 310
+Mobile Network Code (MNC) = 410
+Packet switch domain(PS) state = Not attached
+System Mode = LTE
+LTE Carrier Aggregation state = Deconfigured
+Registration state(EMM) = Registration Denied
+EMM Sub State = Limited Service
+Tracking Area Code (TAC) = 0
+Cell ID = 0
+Network MTU = Not Available
+
+=== show cellular 0/1/0 radio ===
+Radio power mode = Online
+LTE Rx Channel Number(PCC) = 67086
+LTE Tx Channel Number(PCC) = 132622
+LTE Band = B66
+LTE Bandwidth = 10 MHz
+Current RSSI = -69 dBm
+Current RSRP = -101 dBm
+Current RSRQ = -12 dB
+Current SNR = 5.0 dB
+Physical Cell ID = 410
+Number of nearby cells = 3
+Idx      PCI (Physical Cell ID)
+--------------------------------
+1              410
+2              409
+3              220
+Radio Access Technology(RAT) Preference = AUTO 
+Radio Access Technology(RAT) Selected = LTE
+Network Change Event = unknown
+
+
+=== show cellular 0/1/0 gps detail ===
+GPS Feature = enabled
+GPS Mode Configured = standalone
+Current Constellation Configured = gps
+GPS Port Selected = Dedicated GPS port
+GPS Status = GPS acquiring
+Last Location Fix Error = Offline [0x0]
+Last known good GPS coordinates
+-------------------------------
+Latitude = 37 Deg 59 Min 59.9918 Sec North
+Longitude = 117 Deg 0 Min 0.0038 Sec West
+Timestamp (GMT) = Thu Jan  1 00:00:00 1970
+
+Fix type = No fix
+HDOP = 0.0, GPS Mode Used = not configured
+
+Satellite Info
+----------------
+
+=== show cellular 0/1/0 all ===
+Hardware Information
+====================
+Modem Firmware Version = SWIX65C_02.16.05.00
+Device Model ID =  EM9293
+Package Identifier ID =  
+International Mobile Subscriber Identity (IMSI) = 311480712939999
+International Mobile Equipment Identity (IMEI) = 352152500391795
+Integrated Circuit Card ID (ICCID) = 89148000007427866559
+Mobile Subscriber Integrated Services
+Digital Network-Number (MSISDN) = 13152716094
+Factory Serial Number (FSN) = EG5472023104B1
+Modem Status = Modem Online
+Current Modem Temperature = 40 deg C
+PRI SKU ID = 1105171, PRI version = 030.077_000, Carrier = VERIZON
+OEM PRI version = 001.003
+
+Profile Information
+====================
+Profile password Encryption level =  7
+
+
+Profile 1 = INACTIVE **
+--------
+PDP Type = IPv4v6
+Access Point Name (APN) = ims
+Authentication = None
+
+Profile 2 = INACTIVE
+--------
+PDP Type = IPv4v6
+Access Point Name (APN) = vzwadmin
+Authentication = None
+
+Profile 3 = INACTIVE*
+--------
+PDP Type = IPv4v6
+Access Point Name (APN) = V5GA01INTERNET
+Authentication = None
+
+Profile 4 = INACTIVE
+--------
+PDP Type = IPv4v6
+Access Point Name (APN) = vzwapp
+Authentication = None
+
+Profile 6 = INACTIVE
+--------
+PDP Type = IPv4v6
+Access Point Name (APN) = vzwclass6
+Authentication = None
+
+Profile 7 = INACTIVE
+--------
+PDP Type = IPv4v6
+Access Point Name (APN) = vzwiotts
+Authentication = None
+
+  * - Default profile 
+ ** - LTE attach profile
+
+
+Configured default profile for active SIM 0 is profile 3.
+
+
+Data Connection Information
+===========================
+Profile 1, Packet Session Status = INACTIVE
+Profile 2, Packet Session Status = INACTIVE
+Profile 3, Packet Session Status = INACTIVE
+	Call end mode = 3GPP
+	Session disconnect reason type = Call manager defined(3)
+	Session disconnect reason = No service(2001)
+	Cellular is available
+Profile 4, Packet Session Status = INACTIVE
+Profile 5, Packet Session Status = INACTIVE
+Profile 6, Packet Session Status = INACTIVE
+	Call end mode = 3GPP
+	Session disconnect reason type = Call manager defined(3)
+	Session disconnect reason = No service(2001)
+	Cellular is available
+Profile 7, Packet Session Status = INACTIVE
+Profile 8, Packet Session Status = INACTIVE
+Profile 9, Packet Session Status = INACTIVE
+Profile 10, Packet Session Status = INACTIVE
+Profile 11, Packet Session Status = INACTIVE
+Profile 12, Packet Session Status = INACTIVE
+Profile 13, Packet Session Status = INACTIVE
+Profile 14, Packet Session Status = INACTIVE
+Profile 15, Packet Session Status = INACTIVE
+Profile 16, Packet Session Status = INACTIVE
+
+Network Information
+===================
+Current System Time = Sun Dec 20 23:47:18 2026
+Current Service Status = No service
+Current Service = Unknown
+Current Roaming Status = Roaming
+Network Selection Mode = Automatic
+Network = AT&T
+Mobile Country Code (MCC) = 310
+Mobile Network Code (MNC) = 410
+Packet switch domain(PS) state = Not attached
+System Mode = LTE
+LTE Carrier Aggregation state = Deconfigured
+Registration state(EMM) = Registration Denied
+EMM Sub State = Limited Service
+Tracking Area Code (TAC) = 0
+Cell ID = 0
+Network MTU = Not Available
+
+Radio Information
+=================
+Radio power mode = Online
+LTE Rx Channel Number(PCC) = 67086
+LTE Tx Channel Number(PCC) = 132622
+LTE Band = B66
+LTE Bandwidth = 10 MHz
+Current RSSI = -69 dBm
+Current RSRP = -101 dBm
+Current RSRQ = -12 dB
+Current SNR = 5.0 dB
+Physical Cell ID = 410
+Number of nearby cells = 3
+Idx      PCI (Physical Cell ID)
+--------------------------------
+1              410
+2              409
+3              220
+Radio Access Technology(RAT) Preference = AUTO 
+Radio Access Technology(RAT) Selected = LTE
+Network Change Event = unknown
+
+
+LTE bands supported by modem:
+- Bands 1 2 3 4 5 7 8 12 13 14 17 18 19 20 25 26 28 29 30 32 34 38 39 40 41 42 43 46 48 66 71.
+LTE band Preference settings for the active sim(slot 0):
+- Bands 1 2 3 4 5 7 8 12 13 14 17 18 19 20 25 26 28 29 30 32 34 38 39 40 41 42 43 46 48 66 71.
+
+NR5G NSA bands supported by modem:
+- Bands 1 2 3 5 7 8 12 13 14 18 20 25 26 28 29 30 38 40 41 48 66 70 71 75 76 77 78 79.
+NR5G NSA band Preference settings for the active sim(slot 0):
+- Bands 1 2 3 5 7 8 12 13 14 18 20 25 26 28 29 30 38 40 41 48 66 70 71 75 76 77 78 79.
+
+NR5G SA bands supported by modem:
+- Bands 1 2 3 5 7 8 12 13 14 18 20 25 26 28 29 30 38 40 41 48 66 70 71 75 76 77 78 79.
+NR5G SA band Preference settings for the active sim(slot 0):
+- Bands 1 2 3 5 7 8 12 13 14 18 20 25 26 28 29 30 38 40 41 48 66 70 71 75 76 77 78 79.
+
+3G/GSM bands supported by modem:
+Index:
+  23 - WCDMA (Europe, Japan, and China) 2100 band
+  24 - WCDMA US PCS 1900 band
+  26 - WCDMA US 1700 band
+  27 - WCDMA US 850 band
+  28 - WCDMA Japan 800 band
+  50 - WCDMA Europe and Japan 900 band
+  61 - WCDMA Japan 850 band
+3G/GSM band Preference settings for the active sim(slot 0):
+Index:
+  23 - WCDMA (Europe, Japan, and China) 2100 band
+  24 - WCDMA US PCS 1900 band
+  26 - WCDMA US 1700 band
+  27 - WCDMA US 850 band
+  28 - WCDMA Japan 800 band
+  50 - WCDMA Europe and Japan 900 band
+  61 - WCDMA Japan 850 band
+
+===========================================
+
+Band index reference list:
+
+For LTE and 5G, indices 1-128 correspond to bands 1-128.
+
+For 3G, indices 1-64 maps to the 3G bands mentioned against each above.
+
+
+Modem Security Information
+==========================
+Active SIM = 0
+SIM switchover attempts = 0
+Card Holder Verification (CHV1) = Disabled
+SIM Status = OK
+SIM User Operation Required = None
+Number of CHV1 Retries remaining = 3
+
+Cellular Firmware List
+==========================
+ Idx Carrier              FwVersion        PriVersion   Status  
+ 1   ATT                  02.15.01.00      030.059_000  Inactive
+ 2   GENERIC              02.15.01.00      030.054_001  Inactive
+ 3   TMO                  02.15.01.00      030.017_000  Inactive
+ 4   VERIZON              02.16.05.00      030.077_000  Active  
+
+Firmware Activation mode  =  AUTO
+
+FOTA Information
+=================
+FOTA server poll timer (mins) = Disable
+FOTA server connection retry value = 0
+FOTA status = Please re-configure FOTA poll timer
+
+
+GPS Information
+==========================
+GPS Feature = enabled
+GPS Mode Configured = standalone
+Current Constellation Configured = gps
+GPS Port Selected = Dedicated GPS port
+GPS Status = GPS acquiring
+Last Location Fix Error = Offline [0x0]
+Last known good GPS coordinates
+-------------------------------
+Latitude = 37 Deg 59 Min 59.9918 Sec North
+Longitude = 117 Deg 0 Min 0.0038 Sec West
+Timestamp (GMT) = Thu Jan  1 00:00:00 1970
+
+Fix type = No fix
+HDOP = 0.0, GPS Mode Used = not configured
+
+Satellite Info
+----------------
+
+SMS Information
+===============
+Incoming Message Information
+----------------------------
+SMS stored in modem = 0
+SMS archived since booting up = 0
+Total SMS deleted since booting up = 0
+Storage records allocated = 25
+Storage records used = 0
+Number of callbacks triggered by SMS = 0
+Number of successful archive since booting up = 0
+Number of failed archive since booting up = 0
+
+Outgoing Message Information
+----------------------------
+Total SMS sent successfully = 0
+Total SMS send failure = 0
+Number of outgoing SMS pending = 0
+Number of successful archive since booting up = 0
+Number of failed archive since booting up = 0
+Last Outgoing SMS Status = SUCCESS
+Copy-to-SIM Status =     0x0
+Send-to-Network Status = 0x0
+Report-Outgoing-Message-Number:
+  Reference Number =     0
+  Result Code =          0x0
+  Diag Code =            0x0 0x0 0x0 0x0 0x0
+
+SMS Archive URL = 
+
+Mobile app service = Not Available
+
+Modem Crashdump Information
+===========================
+Modem crashdump logging = off
+
+Dying Gasp Information
+===========================
+ Dying Gasp Detach =  Disabled
+ SMS =  Disabled
+
+
+Packet drop stats
+=================
+
+Source IP violation stats:
+ Total dropped IPv4 packets: 0
+ Recently violated IPv4 addresses (Max 4):
+
+ Total dropped IPv6 packets: 0
+ Recently violated IPv6 addresses (Max 4):
+
+
+=== show cellular 0/1/1 hardware ===
+Modem Firmware Version = SWIX65C_02.16.05.00
+Device Model ID =  EM9293
+Package Identifier ID =  
+International Mobile Subscriber Identity (IMSI) = 311480712939999
+International Mobile Equipment Identity (IMEI) = 352152500391795
+Integrated Circuit Card ID (ICCID) = 89148000007427866559
+Mobile Subscriber Integrated Services
+Digital Network-Number (MSISDN) = 13152716094
+Factory Serial Number (FSN) = EG5472023104B1
+Modem Status = Modem Online
+Current Modem Temperature = 40 deg C
+PRI SKU ID = 1105171, PRI version = 030.077_000, Carrier = VERIZON
+OEM PRI version = 001.003
+
+=== show cellular 0/1/1 security ===
+Active SIM = 0
+SIM switchover attempts = 0
+Card Holder Verification (CHV1) = Disabled
+SIM Status = OK
+SIM User Operation Required = None
+Number of CHV1 Retries remaining = 3
+
+=== show cellular 0/1/1 network ===
+Current System Time = Sun Dec 20 23:47:18 2026
+Current Service Status = No service
+Current Service = Unknown
+Current Roaming Status = Roaming
+Network Selection Mode = Automatic
+Network = AT&T
+Mobile Country Code (MCC) = 310
+Mobile Network Code (MNC) = 410
+Packet switch domain(PS) state = Not attached
+System Mode = EDGE
+Location Area Code (LAC) = 0
+Cell ID = 0
+Network MTU = Not Available
+
+=== show cellular 0/1/1 radio ===
+Radio power mode = Online
+LTE Rx Channel Number(PCC) = 67086
+LTE Tx Channel Number(PCC) = 132622
+LTE Band = B66
+LTE Bandwidth = 10 MHz
+Current RSSI = -69 dBm
+Current RSRP = -101 dBm
+Current RSRQ = -12 dB
+Current SNR = 5.0 dB
+Physical Cell ID = 410
+Number of nearby cells = 3
+Idx      PCI (Physical Cell ID)
+--------------------------------
+1              410
+2              409
+3              220
+Radio Access Technology(RAT) Preference = AUTO 
+Radio Access Technology(RAT) Selected = LTE
+Network Change Event = unknown
+
+
+=== show cellular 0/1/1 gps detail ===
+GPS Feature = enabled
+GPS Mode Configured = standalone
+Current Constellation Configured = gps
+GPS Port Selected = Dedicated GPS port
+GPS Status = GPS acquiring
+Last Location Fix Error = Offline [0x0]
+Last known good GPS coordinates
+-------------------------------
+Latitude = 37 Deg 59 Min 59.9918 Sec North
+Longitude = 117 Deg 0 Min 0.0038 Sec West
+Timestamp (GMT) = Thu Jan  1 00:00:00 1970
+
+Fix type = No fix
+HDOP = 0.0, GPS Mode Used = not configured
+
+Satellite Info
+----------------
+
+=== show cellular 0/1/1 all ===
+Hardware Information
+====================
+Modem Firmware Version = SWIX65C_02.16.05.00
+Device Model ID =  EM9293
+Package Identifier ID =  
+International Mobile Subscriber Identity (IMSI) = 311480712939999
+International Mobile Equipment Identity (IMEI) = 352152500391795
+Integrated Circuit Card ID (ICCID) = 89148000007427866559
+Mobile Subscriber Integrated Services
+Digital Network-Number (MSISDN) = 13152716094
+Factory Serial Number (FSN) = EG5472023104B1
+Modem Status = Modem Online
+Current Modem Temperature = 40 deg C
+PRI SKU ID = 1105171, PRI version = 030.077_000, Carrier = VERIZON
+OEM PRI version = 001.003
+
+Profile Information
+====================
+Profile password Encryption level =  7
+
+
+Profile 1 = INACTIVE **
+--------
+PDP Type = IPv4v6
+Access Point Name (APN) = ims
+Authentication = None
+
+Profile 2 = INACTIVE
+--------
+PDP Type = IPv4v6
+Access Point Name (APN) = vzwadmin
+Authentication = None
+
+Profile 3 = INACTIVE*
+--------
+PDP Type = IPv4v6
+Access Point Name (APN) = V5GA01INTERNET
+Authentication = None
+
+Profile 4 = INACTIVE
+--------
+PDP Type = IPv4v6
+Access Point Name (APN) = vzwapp
+Authentication = None
+
+Profile 6 = INACTIVE
+--------
+PDP Type = IPv4v6
+Access Point Name (APN) = vzwclass6
+Authentication = None
+
+Profile 7 = INACTIVE
+--------
+PDP Type = IPv4v6
+Access Point Name (APN) = vzwiotts
+Authentication = None
+
+  * - Default profile 
+ ** - LTE attach profile
+
+
+Configured default profile for active SIM 0 is profile 3.
+
+
+Data Connection Information
+===========================
+Profile 1, Packet Session Status = INACTIVE
+Profile 2, Packet Session Status = INACTIVE
+Profile 3, Packet Session Status = INACTIVE
+	Call end mode = 3GPP
+	Session disconnect reason type = Call manager defined(3)
+	Session disconnect reason = No service(2001)
+	Cellular is available
+Profile 4, Packet Session Status = INACTIVE
+Profile 5, Packet Session Status = INACTIVE
+Profile 6, Packet Session Status = INACTIVE
+	Call end mode = 3GPP
+	Session disconnect reason type = Call manager defined(3)
+	Session disconnect reason = No service(2001)
+	Cellular is available
+Profile 7, Packet Session Status = INACTIVE
+Profile 8, Packet Session Status = INACTIVE
+Profile 9, Packet Session Status = INACTIVE
+Profile 10, Packet Session Status = INACTIVE
+Profile 11, Packet Session Status = INACTIVE
+Profile 12, Packet Session Status = INACTIVE
+Profile 13, Packet Session Status = INACTIVE
+Profile 14, Packet Session Status = INACTIVE
+Profile 15, Packet Session Status = INACTIVE
+Profile 16, Packet Session Status = INACTIVE
+
+Network Information
+===================
+Current System Time = Sun Dec 20 23:47:18 2026
+Current Service Status = No service
+Current Service = Unknown
+Current Roaming Status = Roaming
+Network Selection Mode = Automatic
+Network = AT&T
+Mobile Country Code (MCC) = 310
+Mobile Network Code (MNC) = 410
+Packet switch domain(PS) state = Not attached
+System Mode = LTE
+LTE Carrier Aggregation state = Deconfigured
+Registration state(EMM) = Registration Denied
+EMM Sub State = Limited Service
+Tracking Area Code (TAC) = 0
+Cell ID = 0
+Network MTU = Not Available
+
+Radio Information
+=================
+Radio power mode = Online
+LTE Rx Channel Number(PCC) = 67086
+LTE Tx Channel Number(PCC) = 132622
+LTE Band = B66
+LTE Bandwidth = 10 MHz
+Current RSSI = -69 dBm
+Current RSRP = -101 dBm
+Current RSRQ = -12 dB
+Current SNR = 5.0 dB
+Physical Cell ID = 410
+Number of nearby cells = 3
+Idx      PCI (Physical Cell ID)
+--------------------------------
+1              410
+2              409
+3              220
+Radio Access Technology(RAT) Preference = AUTO 
+Radio Access Technology(RAT) Selected = LTE
+Network Change Event = unknown
+
+
+LTE bands supported by modem:
+- Bands 1 2 3 4 5 7 8 12 13 14 17 18 19 20 25 26 28 29 30 32 34 38 39 40 41 42 43 46 48 66 71.
+LTE band Preference settings for the active sim(slot 0):
+- Bands 1 2 3 4 5 7 8 12 13 14 17 18 19 20 25 26 28 29 30 32 34 38 39 40 41 42 43 46 48 66 71.
+
+NR5G NSA bands supported by modem:
+- Bands 1 2 3 5 7 8 12 13 14 18 20 25 26 28 29 30 38 40 41 48 66 70 71 75 76 77 78 79.
+NR5G NSA band Preference settings for the active sim(slot 0):
+- Bands 1 2 3 5 7 8 12 13 14 18 20 25 26 28 29 30 38 40 41 48 66 70 71 75 76 77 78 79.
+
+NR5G SA bands supported by modem:
+- Bands 1 2 3 5 7 8 12 13 14 18 20 25 26 28 29 30 38 40 41 48 66 70 71 75 76 77 78 79.
+NR5G SA band Preference settings for the active sim(slot 0):
+- Bands 1 2 3 5 7 8 12 13 14 18 20 25 26 28 29 30 38 40 41 48 66 70 71 75 76 77 78 79.
+
+3G/GSM bands supported by modem:
+Index:
+  23 - WCDMA (Europe, Japan, and China) 2100 band
+  24 - WCDMA US PCS 1900 band
+  26 - WCDMA US 1700 band
+  27 - WCDMA US 850 band
+  28 - WCDMA Japan 800 band
+  50 - WCDMA Europe and Japan 900 band
+  61 - WCDMA Japan 850 band
+3G/GSM band Preference settings for the active sim(slot 0):
+Index:
+  23 - WCDMA (Europe, Japan, and China) 2100 band
+  24 - WCDMA US PCS 1900 band
+  26 - WCDMA US 1700 band
+  27 - WCDMA US 850 band
+  28 - WCDMA Japan 800 band
+  50 - WCDMA Europe and Japan 900 band
+  61 - WCDMA Japan 850 band
+
+===========================================
+
+Band index reference list:
+
+For LTE and 5G, indices 1-128 correspond to bands 1-128.
+
+For 3G, indices 1-64 maps to the 3G bands mentioned against each above.
+
+
+Modem Security Information
+==========================
+Active SIM = 0
+SIM switchover attempts = 0
+Card Holder Verification (CHV1) = Disabled
+SIM Status = OK
+SIM User Operation Required = None
+Number of CHV1 Retries remaining = 3
+
+Cellular Firmware List
+==========================
+ Idx Carrier              FwVersion        PriVersion   Status  
+ 1   ATT                  02.15.01.00      030.059_000  Inactive
+ 2   GENERIC              02.15.01.00      030.054_001  Inactive
+ 3   TMO                  02.15.01.00      030.017_000  Inactive
+ 4   VERIZON              02.16.05.00      030.077_000  Active  
+
+Firmware Activation mode  =  AUTO
+
+FOTA Information
+=================
+FOTA server poll timer (mins) = Disable
+FOTA server connection retry value = 0
+FOTA status = Please re-configure FOTA poll timer
+
+
+GPS Information
+==========================
+GPS Feature = enabled
+GPS Mode Configured = standalone
+Current Constellation Configured = gps
+GPS Port Selected = Dedicated GPS port
+GPS Status = GPS acquiring
+Last Location Fix Error = Offline [0x0]
+Last known good GPS coordinates
+-------------------------------
+Latitude = 37 Deg 59 Min 59.9918 Sec North
+Longitude = 117 Deg 0 Min 0.0038 Sec West
+Timestamp (GMT) = Thu Jan  1 00:00:00 1970
+
+Fix type = No fix
+HDOP = 0.0, GPS Mode Used = not configured
+
+Satellite Info
+----------------
+
+SMS Information
+===============
+Incoming Message Information
+----------------------------
+SMS stored in modem = 0
+SMS archived since booting up = 0
+Total SMS deleted since booting up = 0
+Storage records allocated = 25
+Storage records used = 0
+Number of callbacks triggered by SMS = 0
+Number of successful archive since booting up = 0
+Number of failed archive since booting up = 0
+
+Outgoing Message Information
+----------------------------
+Total SMS sent successfully = 0
+Total SMS send failure = 0
+Number of outgoing SMS pending = 0
+Number of successful archive since booting up = 0
+Number of failed archive since booting up = 0
+Last Outgoing SMS Status = SUCCESS
+Copy-to-SIM Status =     0x0
+Send-to-Network Status = 0x0
+Report-Outgoing-Message-Number:
+  Reference Number =     0
+  Result Code =          0x0
+  Diag Code =            0x0 0x0 0x0 0x0 0x0
+
+SMS Archive URL = 
+
+Mobile app service = Not Available
+
+Modem Crashdump Information
+===========================
+Modem crashdump logging = off
+
+Dying Gasp Information
+===========================
+ Dying Gasp Detach =  Disabled
+ SMS =  Disabled
+
+
+Packet drop stats
+=================
+
+Source IP violation stats:
+ Total dropped IPv4 packets: 0
+ Recently violated IPv4 addresses (Max 4):
+
+ Total dropped IPv6 packets: 0
+ Recently violated IPv6 addresses (Max 4):
+
